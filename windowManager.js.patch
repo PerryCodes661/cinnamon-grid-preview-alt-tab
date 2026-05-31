@@ -1,0 +1,20 @@
+--- a/js/ui/windowManager.js
++++ b/js/ui/windowManager.js
+@@ -20,6 +20,7 @@
+ const {CoverflowSwitcher} = imports.ui.appSwitcher.coverflowSwitcher;
+ const {TimelineSwitcher} = imports.ui.appSwitcher.timelineSwitcher;
+ const {ClassicSwitcher} = imports.ui.appSwitcher.classicSwitcher;
++const {GridSwitcher} = imports.ui.appSwitcher.gridSwitcher;
+ 
+ // maps org.cinnamon window-effect-speed
+ const WINDOW_ANIMATION_TIME_MULTIPLIERS = [
+@@ -1348,6 +1349,9 @@
+             case 'timeline':
+                 new TimelineSwitcher(binding);
+                 break;
++            case 'custom-grid':
++                new GridSwitcher(binding);
++                break;
+             default:
+                 new ClassicSwitcher(binding);
+         }
